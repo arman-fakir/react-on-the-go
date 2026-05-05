@@ -1,0 +1,19 @@
+.countryStyle{
+    border: 2px solid salmon;
+    margin: 10px;
+    padding: 20px;
+    border-radius: 40px;
+}
+
+.country-visited{
+    background-color: aquamarine;
+}
+
+.countryBtn{
+    padding: 15px 20px;
+    border-radius: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    border: none;
+    margin: 10px;
+}
